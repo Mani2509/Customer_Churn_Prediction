@@ -1,0 +1,26 @@
+artifact_path: file:c:/Users/D E L L/Desktop/app/Customer_Churn_Prediction/mlruns/1/models/m-e27bd71ce73d4d6b87fdb34551e41095/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+    - xgboost.core.Booster
+    - xgboost.sklearn.XGBClassifier
+mlflow_version: 3.18.1
+model_id: m-e27bd71ce73d4d6b87fdb34551e41095
+model_size_bytes: 301858
+model_uuid: m-e27bd71ce73d4d6b87fdb34551e41095
+prompts: null
+run_id: a23a152a769644f3b4b8a8c2a88b3389
+utc_time_created: '2026-12-13 07:47:22.466539'
