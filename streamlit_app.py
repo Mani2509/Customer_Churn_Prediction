@@ -72,7 +72,7 @@ with st.form("customer_form"):
 
         try:
             response = requests.post(
-                "http://127.0.0.1:8000/predict",
+                "https://customer-churn-prediction-aocv.onrender.com/predict",
                 json=customer_data,
                 timeout=30
             )
@@ -231,7 +231,7 @@ if uploaded_file is not None:
 
                 try:
                     response = requests.post(
-                        "http://127.0.0.1:8000/predict/batch",
+                        "https://customer-churn-prediction-aocv.onrender.com/predict/batch",
                         json=customer_list,
                         timeout=60
                     )
