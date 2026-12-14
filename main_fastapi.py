@@ -17,7 +17,7 @@ logging.basicConfig(
 )
 
 #Load Model file
-model = joblib.load("churn_pipeline.pkl")
+model = joblib.load("customer_churn_prediction.pkl")
 
 # Create FastAPI Application
 app = FastAPI(
