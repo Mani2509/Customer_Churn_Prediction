@@ -7,3 +7,5 @@ numpy
 scikit-learn
 joblib
 requests
+pytest
+httpx
