@@ -11,6 +11,8 @@ services:
     build: .
     container_name: churn_streamlit
     command: streamlit run streamlit_app.py --server.address 0.0.0.0 --server.port 8501
+    environment:
+      API_BASE_URL: http://fastapi:8000
     ports:
       - "8501:8501"
     depends_on:
